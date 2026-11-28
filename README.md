@@ -87,6 +87,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 154 | Cual es la siguiente matricula | [`CualEsLaSiguienteMatricula.java`](001-100/154.Cual%20es%20la%20siguiente%20matricula/CualEsLaSiguienteMatricula.java) |
 | 155 | Perimetro de un rectangulo | [`PerimetroDeUnRectangulo.java`](001-100/155.Perimetro%20de%20un%20rectangulo/PerimetroDeUnRectangulo.java) |
 | 156 | Ascensor | [`Ascensor.java`](001-100/156.Ascensor/Ascensor.java) |
+| 157 | Cuantos dias faltan | [`CuantosDiasFaltan.java`](001-100/157.Cuantos%20dias%20faltan/CuantosDiasFaltan.java) |
 
 </details>
 
