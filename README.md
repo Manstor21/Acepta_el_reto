@@ -90,6 +90,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 157 | Cuantos dias faltan | [`CuantosDiasFaltan.java`](001-100/157.Cuantos%20dias%20faltan/CuantosDiasFaltan.java) |
 | 158 | Los saltos de Mario | [`LosSaltosDeMario.java`](001-100/158.Los%20saltos%20de%20Mario/LosSaltosDeMario.java) |
 | 159 | Viendo pasar el tiempo | [`ViendoPasarElTiempo.java`](001-100/159.Viendo%20pasar%20el%20tiempo/ViendoPasarElTiempo.java) |
+| 160 | Matrices triangulares | [`MatricesTriangulares.java`](001-100/160.Matrices%20triangulares/MatricesTriangulares.java) |
 
 </details>
 
