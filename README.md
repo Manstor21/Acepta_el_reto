@@ -92,6 +92,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 159 | Viendo pasar el tiempo | [`ViendoPasarElTiempo.java`](001-100/159.Viendo%20pasar%20el%20tiempo/ViendoPasarElTiempo.java) |
 | 160 | Matrices triangulares | [`MatricesTriangulares.java`](001-100/160.Matrices%20triangulares/MatricesTriangulares.java) |
 | 161 | Calculo de la Mediana | [`CalculoDeLaMediana.java`](001-100/161.Calculo%20de%20la%20Mediana/CalculoDeLaMediana.java) |
+| 162 | Tableros de Ajedrez | [`TablerosDeAjedrez.java`](001-100/162.Tableros%20de%20Ajedrez/TablerosDeAjedrez.java) |
 
 </details>
 
