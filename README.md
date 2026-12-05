@@ -93,6 +93,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 160 | Matrices triangulares | [`MatricesTriangulares.java`](001-100/160.Matrices%20triangulares/MatricesTriangulares.java) |
 | 161 | Calculo de la Mediana | [`CalculoDeLaMediana.java`](001-100/161.Calculo%20de%20la%20Mediana/CalculoDeLaMediana.java) |
 | 162 | Tableros de Ajedrez | [`TablerosDeAjedrez.java`](001-100/162.Tableros%20de%20Ajedrez/TablerosDeAjedrez.java) |
+| 163 | Sumale uno | [`SumaleUno.java`](001-100/163.Sumale%20uno/SumaleUno.java) |
 
 </details>
 
