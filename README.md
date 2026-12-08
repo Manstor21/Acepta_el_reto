@@ -95,6 +95,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 162 | Tableros de Ajedrez | [`TablerosDeAjedrez.java`](001-100/162.Tableros%20de%20Ajedrez/TablerosDeAjedrez.java) |
 | 163 | Sumale uno | [`SumaleUno.java`](001-100/163.Sumale%20uno/SumaleUno.java) |
 | 164 | Area de un rectangulo | [`AreaDeUnRectangulo.java`](001-100/164.Area%20de%20un%20rectangulo/AreaDeUnRectangulo.java) |
+| 165 | Numero hyperpar | [`NumeroHyperpar.java`](001-100/165.Numero%20hyperpar/NumeroHyperpar.java) |
 
 </details>
 
