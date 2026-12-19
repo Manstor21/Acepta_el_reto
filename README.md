@@ -107,6 +107,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 174 | Ano 2013 | [`Ano2013.java`](001-100/174.Ano%202013/Ano2013.java) |
 | 175 | Manias tenemos todos | [`ManiasTenemosTodos.java`](001-100/175.Manias%20tenemos%20todos/ManiasTenemosTodos.java) |
 | 176 | Campo de minas | [`CampoDeMinas.java`](001-100/176.Campo%20de%20minas/CampoDeMinas.java) |
+| 177 | Juego con numeros | [`JuegoConNumeros.java`](001-100/177.Juego%20con%20numeros/JuegoConNumeros.java) |
 
 </details>
 
