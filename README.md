@@ -109,6 +109,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 176 | Campo de minas | [`CampoDeMinas.java`](001-100/176.Campo%20de%20minas/CampoDeMinas.java) |
 | 177 | Juego con numeros | [`JuegoConNumeros.java`](001-100/177.Juego%20con%20numeros/JuegoConNumeros.java) |
 | 178 | Quinto milenio | [`QuintoMilenio.java`](001-100/178.Quinto%20milenio/QuintoMilenio.java) |
+| 179 | Molinos de viento | [`MolinosDeViento.java`](001-100/179.Molinos%20de%20viento/MolinosDeViento.java) |
 
 </details>
 
