@@ -112,6 +112,7 @@ Cada problema se organiza en su propia carpeta dentro del volumen que le corresp
 | 179 | Molinos de viento | [`MolinosDeViento.java`](001-100/179.Molinos%20de%20viento/MolinosDeViento.java) |
 | 180 | Triangulos | [`Triangulos.java`](001-100/180.Triangulos/Triangulos.java) |
 | 181 | Las torres perezosas | [`LasTorresPerezosas.java`](001-100/181.Las%20torres%20perezosas/LasTorresPerezosas.java) |
+| 182 | Persistencia multiplicativa de los numeros | [`PersistenciaMultiplicativaDeLosNumeros.java`](001-100/182.Persistencia%20multiplicativa%20de%20los%20numeros/PersistenciaMultiplicativaDeLosNumeros.java) |
 
 </details>
 
